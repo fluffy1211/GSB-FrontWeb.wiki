@@ -6,7 +6,7 @@
 # MCD :
 
 
-<img width="560" alt="SCR-20241215-pezz" src="https://github.com/user-attachments/assets/ee45e00b-4396-44e6-a477-d02d6956c2cd" />
+<img width="560" alt="SCR-20241215-pezz" src="https://github.com/user-attachments/assets/46f12032-b3a6-40aa-b6e0-d1bceb9d12c1" />
 
 # TRELLO :
 
