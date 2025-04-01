@@ -1,3 +1,11 @@
+# Documentations :
+
+
+## Documentation technique : https://docs.google.com/document/d/1h0vl-RN5gebv9PIpDstgJ_RCneiioyQYOpToDnT7E7Q/edit?usp=drive_link
+
+## Documentation client : https://docs.google.com/document/d/1Wl7oOUlP1U0HnUbV69WhL0ybQs5naD539dmhKcEnAdw/edit?usp=drive_link
+
+
 # GANTT :
 
 
