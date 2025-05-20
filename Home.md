@@ -19,7 +19,7 @@
 # TRELLO :
 
 
-<img width="1200" alt="SCR-20241215-pdzb" src="https://github.com/user-attachments/assets/126541c7-387f-4383-abdc-db72990ba29f" />
+<img width="1200" alt="SCR-20241215-pdzb" src="https://github.com/user-attachments/assets/665d4c54-04e6-4825-ba5f-e393b0c6f35e" />
 
 
 # CANVA :
