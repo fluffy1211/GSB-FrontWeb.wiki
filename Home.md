@@ -9,7 +9,7 @@
 # GANTT :
 
 
-<img width="1400" alt="Diagramme de GANTT" src="https://github.com/user-attachments/assets/f2108fd5-bda1-48b3-af44-6dbd3fd7c29f" />
+<img width="1400" alt="Diagramme de GANTT" src="https://github.com/user-attachments/assets/7cceb3b2-1a29-473b-b1f6-176ff46dbfa7" />
 
 # MCD :
 
